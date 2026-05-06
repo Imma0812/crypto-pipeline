@@ -1,0 +1,36 @@
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# os
+.DS_Store
+Thumbs.db
+
+# editeurs
+.idea/
+.vscode/
+
+# secrets
+.env
+
+# dbt
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+
+# prefect
+.prefect/
+
+# docker volumes
+postgres_data/
+metabase_data/
+
+# tests
+.pytest_cache/
+pytest-cache-files-*/
+.coverage
+htmlcov/

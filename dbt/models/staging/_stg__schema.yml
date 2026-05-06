@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: stg_coin_snapshots
+    description: "snapshots cryptos nettoyes (cast + symbol upper)"
+    columns:
+      - name: id
+        tests:
+          - unique
+          - not_null
+      - name: coin_id
+        tests:
+          - not_null
+      - name: symbol
+        tests:
+          - not_null
+      - name: snapshot_at
+        tests:
+          - not_null

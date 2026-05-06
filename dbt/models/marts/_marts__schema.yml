@@ -1,0 +1,31 @@
+version: 2
+
+models:
+  - name: mart_top_movers
+    description: "top gainers et losers 24h - une ligne par coin (le plus recent snapshot)"
+    columns:
+      - name: coin_id
+        tests:
+          - unique
+          - not_null
+      - name: symbol
+        tests:
+          - not_null
+
+  - name: mart_coin_daily
+    description: "stats journalieres par coin (avg/min/max price, volume)"
+    columns:
+      - name: coin_id
+        tests:
+          - not_null
+      - name: snapshot_day
+        tests:
+          - not_null
+
+  - name: mart_volatility
+    description: "volatilite simple par coin (stddev du pct_change_24h)"
+    columns:
+      - name: coin_id
+        tests:
+          - unique
+          - not_null

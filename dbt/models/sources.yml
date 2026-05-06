@@ -1,0 +1,21 @@
+version: 2
+
+sources:
+  - name: raw
+    description: "donnees brutes ingerees depuis l API CoinGecko"
+    schema: raw
+    tables:
+      - name: coin_snapshots
+        description: "snapshot des top cryptos a un instant T"
+        columns:
+          - name: id
+            description: "PK auto-incrementee"
+            tests:
+              - unique
+              - not_null
+          - name: coin_id
+            tests:
+              - not_null
+          - name: snapshot_at
+            tests:
+              - not_null
